@@ -1,0 +1,64 @@
+{
+  "dataset": "higgs",
+  "condition": "stability",
+  "seed": 101,
+  "n_samples": 2000000,
+  "reference_size": 5000,
+  "base_gamma": 0.01,
+  "config": {
+    "n_clusters": 2,
+    "hidden_dim": 128,
+    "latent_dim": 3,
+    "epochs": 200,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "fuzzifier": 2.0,
+    "silhouette_threshold": 0.5,
+    "adjustment_gamma": 0.01,
+    "evaluation_interval": 10,
+    "evaluation_epochs": null,
+    "gate_metric": "reference",
+    "validation_metrics": [
+      "reference"
+    ],
+    "fcm_max_iter": 50,
+    "fcm_tolerance": 0.0001,
+    "evaluation_size": 5000,
+    "fcm_block_size": 65536,
+    "silhouette_block_size": 512,
+    "seed": 101,
+    "device": "cuda:0"
+  },
+  "policy": "two 2%-SD latent perturbations; mean assignment ARI >= 0.9",
+  "guidance_schedule": "decision at each check applies from the next epoch through the next check",
+  "gate_openings": 20,
+  "active_decisions": 20,
+  "first_open_epoch": 10,
+  "first_active_decision_epoch": 10,
+  "guided_epochs": 190,
+  "first_guided_epoch": 11,
+  "cumulative_guidance_strength": 190.0,
+  "cumulative_effective_gamma": 1.9000000000000001,
+  "final_silhouette": 0.40838539600372314,
+  "final_metrics": {
+    "ACC": 0.5027045,
+    "NMI": 0.00016068612002201286,
+    "ARI": -5.65409315832556e-05
+  },
+  "checkpoints": {
+    "200": {
+      "silhouette": 0.40838539600372314,
+      "external_metrics": {
+        "ACC": 0.5027045,
+        "NMI": 0.00016068612002201286,
+        "ARI": -5.65409315832556e-05
+      },
+      "gate_openings": 20,
+      "guided_epochs": 190,
+      "first_guided_epoch": 11,
+      "cumulative_effective_gamma": 1.9000000000000001
+    }
+  },
+  "wall_seconds": 3761.6692084202077,
+  "decision_seconds": 14.171599384397268
+}

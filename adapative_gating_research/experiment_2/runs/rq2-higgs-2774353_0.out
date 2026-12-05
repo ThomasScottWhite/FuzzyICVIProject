@@ -1,0 +1,2 @@
+2.9.1+cu126 Tesla V100-SXM2-32GB
+higgs seed=101 no_guidance: ARI=0.0007, NMI=0.0003, guided_epochs=0; saved adapative_gating_research/experiment_2/runs/gamma_sweep_1000/higgs/no_guidance/gamma-0/seed-101
