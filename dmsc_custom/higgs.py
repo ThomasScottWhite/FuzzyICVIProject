@@ -1,5 +1,3 @@
-"""Reproducible, bounded-memory reduction of the local headerless HIGGS CSV."""
-
 from __future__ import annotations
 
 import argparse
